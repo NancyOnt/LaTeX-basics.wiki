@@ -5,9 +5,9 @@ Clase del 22 de Octubre (clase 1) con Daniel
 
 Unicode es el código único para caracteres en cualquier sistema operativo (UTF-8)
 
-Lua lenguaje de programación para LaTex
+Lua es el lenguaje de programación para LaTex
 
-Carácteres reservados:
+Caracteres reservados:
 
 \ antibarra  con esta linea siempre enpiesas cualquier indicación
 

@@ -1,6 +1,6 @@
 Welcome to the LaTeX-basics wiki!
+# LaTeX
 
-**LaTeX**
 Clase del 22 de Octubre (clase 1) con Daniel 
 
 Unicode es el código único para caracteres en cualquier sistema operativo (UTF-8)
